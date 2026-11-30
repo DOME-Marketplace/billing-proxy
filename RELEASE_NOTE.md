@@ -2,6 +2,13 @@
 
 **Release Notes** of the *Billing Proxy* software:
 
+### <code>2.3.0</code> :calendar: 30/11/2026
+**Feature**
+* Add **proxy** functionalities: **applyTaxes** - `/applyTaxes` 
+**Improvements**
+* Enhanced JSON serialization by adding support for Gson @SerializedName annotations in Jackson ObjectMapper.
+
+
 ### <code>2.2.0</code> :calendar: 02/07/2026
 **Improvements**
 * Set proxy configuration in `application.yml` and `BillingEngineApiClient` for invoking external Billing Engine via `caddy-proxy`. 
