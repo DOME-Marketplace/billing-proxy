@@ -104,5 +104,15 @@ public class BillingProxyController {
 		return ResponseEntity.ok(billingProxyService.invoicingApplyTaxes(billsWithoutTaxes));
 
 	}
+	
+	@PostMapping("/applyTaxes")
+	public ResponseEntity <List<Invoice>> applyTaxes(@RequestBody List<Invoice> invoicesWithoutTaxes) throws BillingProxyException{
+		logger.info("Received request to calculate taxes to invoice...");
+		
+		billingProxyService.invoicingApplyTaxes(invoicesWithoutTaxes);
+			
+		return ResponseEntity.ok(billingProxyService.invoicingApplyTaxes(invoicesWithoutTaxes));
+
+	}
 
 }
